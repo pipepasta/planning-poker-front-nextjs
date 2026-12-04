@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 const siteName = "macaroni poker";
 const description = "online planning poker application";
-const url = "https://macaroni-poker.vercel.app";
+const url = "https://poker.pipepasta.com";
 
 export const metadata: Metadata = {
     title: { default: siteName, template: `%s | ${siteName}` },
