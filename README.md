@@ -1,5 +1,5 @@
 # planning-poker-front-nextjs
-online planning poker application hosted on https://macaroni-poker.vercel.app/  
+online planning poker application hosted on https://poker.pipepasta.com/  
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/8dddb010-2ff3-4c50-9365-bffbe10cfb76" />
 
@@ -17,6 +17,6 @@ then Open [http://localhost:3000](http://localhost:3000) with your browser.
 
 ## production development
 ### URL
-https://macaroni-poker.vercel.app/
+https://poker.pipepasta.com/
 ### deployment
 Application is automatically deployed by Vercel when the feature branch is merged into main.
