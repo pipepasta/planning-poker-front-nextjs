@@ -12,7 +12,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Code Quality
 - `npm run lint` - Run Biome linting and formatting checks
-- `npm run typecheck` - Run TypeScript type checking (`tsc --noEmit`)
+- `npm run typecheck` - Run TypeScript type checking (`next typegen && tsc --noEmit`; `typegen` writes the gitignored `next-env.d.ts` that image imports need, so it works on a clean checkout)
 - `npm test` - Run Vitest test suite once
 - `npm run test:watch` - Run Vitest in watch mode
 
