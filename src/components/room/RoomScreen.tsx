@@ -68,7 +68,6 @@ const RoomSkeleton = () => (
         <Skeleton className="h-10 w-full max-w-3xl" />
         <Skeleton className="h-64 w-full" />
         <Skeleton className="h-12 w-84" />
-        <Skeleton className="h-28 w-full max-w-md" />
     </div>
 );
 
@@ -82,6 +81,7 @@ const LoadingRoom = () => (
     <main className="min-h-dvh">
         <Shell>
             <RoomSkeleton />
+            <Skeleton className="h-28 w-full max-w-md" />
         </Shell>
     </main>
 );
